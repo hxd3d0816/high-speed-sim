@@ -3072,7 +3072,7 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
   if(plan?.route?.id==='free'&&plan.route.distanceStatus!=='用户指定里程'){const from=stationMap.get(plan.route.names?.[0]),to=stationMap.get(plan.route.names?.at(-1));if(from&&to)restoredRoute={...P.makeRoute(from,to),departureTrack:plan.route.departureTrack||1};}
   if(plan?.route?.id==='bridge-practice')restoredRoute=P.bridgePractice();
   if(plan?.route?.id==='hxd3d-experience')restoredRoute=RailImmersion.demoRoute();
-  if(plan?.route?.serviceCode===plan?.service&&serviceRecord(plan.service))restoredRoute={...RailServicePlan.route(serviceRecord(plan.service),RailNationalStations.stations,P),departureTrack:[1,2,3,4].includes(plan.route.departureTrack)?plan.route.departureTrack:1};
+  if(plan?.service&&plan.route?.serviceCode===plan.service&&serviceRecord(plan.service))restoredRoute={...RailServicePlan.route(serviceRecord(plan.service),RailNationalStations.stations,P),departureTrack:[1,2,3,4].includes(plan.route.departureTrack)?plan.route.departureTrack:1};
   else if(restoredRoute&&[1,2,3,4].includes(plan?.route?.departureTrack))restoredRoute={...restoredRoute,departureTrack:plan.route.departureTrack};
   if(restoredRoute&&restoredRoute.names.length===2&&plan?.route?.distanceStatus==='用户指定里程'&&Number.isFinite(plan.route.km?.[1])&&plan.route.km[1]>=8&&plan.route.km[1]<=15000)restoredRoute={...restoredRoute,km:[0,plan.route.km[1]],bridges:[],sceneryVersion:0,distanceStatus:'用户指定里程'};
   let s=P.create(initialTrain,restoredRoute||DF11GRoute.route);
