@@ -189,6 +189,19 @@ body.hxd3d-cab #cockpit-route{top:164px;min-height:34px}
 @media(max-width:600px) and (orientation:portrait){body.hxd3d-cab #driving-hud{top:70px!important;left:10px!important;right:10px!important}body.hxd3d-cab #camera-controls{top:177px!important;left:10px!important;max-width:calc(100% - 20px)}body.hxd3d-cab #hxd-view{top:220px;left:10px;max-width:260px}body.hxd3d-cab #cockpit-route{top:261px}body.hxd3d-cab #hxd-controls{bottom:calc(65px + env(safe-area-inset-bottom))}body.hxd3d-cab #hxd-equipment{max-height:180px;overflow:auto}}
 @media(max-height:600px) and (orientation:landscape){body.hxd3d-cab #driving-hud{top:52px!important;left:220px!important;right:10px!important}body.hxd3d-cab #camera-controls{top:52px!important;left:10px!important;max-width:200px}body.hxd3d-cab #camera-controls select{width:110px!important}body.hxd3d-cab #camera-controls #restore-picture{width:auto}body.hxd3d-cab #hxd-view{top:94px;left:10px;max-width:200px}body.hxd3d-cab #cockpit-route{top:134px}body.hxd3d-cab #hxd-equipment{max-height:104px;overflow:auto}}
 
+</style><style>
+body.driver-seat{background:#172021;--drive-bottom:0px}body.driver-seat .topbar,body.driver-seat #simple-nav,body.driver-seat #phone-tabs,body.driver-seat #driving-hud,body.driver-seat #hxd-controls,body.driver-seat #hxd-view,body.driver-seat #cockpit-controls,body.driver-seat #camera-controls,body.driver-seat #cockpit-message,body.driver-seat #tutorial,body.driver-seat #look-controls,body.driver-seat #render-settings{display:none!important}
+#driver-tools,#driver-context,#driver-checklist,#driver-caption,#driver-targets{display:none}body.driver-seat #driver-tools{display:flex;position:absolute;right:max(12px,env(safe-area-inset-right));top:max(10px,env(safe-area-inset-top));z-index:35;align-items:center;gap:5px}#driver-tools>span{font:11px ui-monospace,monospace;letter-spacing:1px;color:#d5dbcc;text-shadow:0 1px 5px #000;margin-right:6px}#driver-tools small{font:9px sans-serif;color:#9caaa0;letter-spacing:0}body.driver-seat #driver-tools button{border:1px solid #bac4ae45;border-radius:5px;background:#1b2a29bf;backdrop-filter:blur(6px);color:#d3ddcd;min-height:34px;padding:5px 11px;font-size:11px;box-shadow:0 2px 5px #0002}body.driver-seat #driver-targets{display:block;position:absolute;inset:0;pointer-events:none;z-index:11}
+#driver-targets button{position:absolute;transform:translate(-50%,-50%);width:38px;height:38px;min-height:38px;background:transparent;border:0;padding:0;pointer-events:auto;border-radius:50%;color:#d9d9be;touch-action:manipulation}#driver-targets button i{display:block;width:8px;height:8px;border-radius:50%;margin:auto;border:1px solid #d9d4a599;box-shadow:0 0 0 3px #132b271c}#driver-targets button span{display:none;position:absolute;bottom:32px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:4px 7px;background:#152523e6;border:1px solid #a4b18a77;border-radius:4px;font-size:10px;color:#dce2cf}#driver-targets button:hover span,#driver-targets button:focus-visible span,#driver-targets button.selected span{display:block}#driver-targets button:hover i,#driver-targets button.selected i{background:#d6c695;border-color:#eee2b1;box-shadow:0 0 0 4px #dac38230}#driver-targets button.quiet:not(:hover):not(:focus-visible) i{opacity:0}
+body.driver-seat #driver-context{display:block;position:absolute;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:25;width:min(455px,calc(100% - 24px));padding:10px 12px;background:#152322eb;backdrop-filter:blur(10px);border:1px solid #899b7d88;border-radius:8px;box-shadow:0 6px 30px #0005;color:#dce4d2}.driver-context-head{display:flex;align-items:center;gap:10px}.driver-context-head strong{font-size:13px;font-weight:500}.driver-context-head output{font:11px monospace;color:#b3c29c;margin-left:auto}body.driver-seat #driver-control-close{border:0;background:transparent;color:#a8b69f;min-width:30px;min-height:26px;padding:0;font-size:19px}#driver-control-actions{display:flex;gap:7px;margin-top:8px}#driver-control-actions button{flex:1;min-height:42px;font-size:12px;padding:6px;background:linear-gradient(#3a4c44,#273a32);color:#e2e5ce;border:1px solid #7a8b6c;border-radius:4px;touch-action:manipulation}#driver-control-note{font-size:10px;line-height:1.6;color:#99ab97;margin:6px 0 0}
+body.driver-seat #driver-checklist{display:block;position:absolute;top:58px;right:12px;width:260px;max-height:calc(100% - 180px);overflow:auto;z-index:27;padding:10px 12px;background:#152623eb;color:#d1d9c5;border:1px solid #71856c;border-radius:7px;box-shadow:0 7px 20px #0004}#driver-checklist>div{display:flex;justify-content:space-between;align-items:center}#driver-checklist b{font-size:13px}#driver-flow-close{border:0;background:none;color:#c0c9ac;font-size:20px;padding:0;min-height:26px}#driver-flow-list{list-style:none;padding:0;margin:8px 0}#driver-flow-list button{width:100%;text-align:left;min-height:36px;background:transparent;border:0;border-bottom:1px solid #576b4f50;color:#ccceb2;padding:6px 0;font-size:11px}#driver-flow-list button.done{color:#799e77}#driver-checklist p{font-size:9px;color:#8b9d85;line-height:1.5;margin:5px 0}
+body.driver-seat #driver-caption{display:block;position:absolute;left:50%;top:12%;transform:translateX(-50%);max-width:65%;z-index:16;padding:6px 13px;background:#152523cb;border:1px solid #82947544;border-radius:4px;color:#e0dec4;font-size:11px;text-align:center;pointer-events:none}body.driver-seat #pause-overlay{top:20%!important;left:50%!important;right:auto!important;transform:translateX(-50%);width:210px;max-width:65%;padding:12px!important;border:1px solid #a4ad8d!important;background:#142421e0!important;box-shadow:0 8px 28px #0003;z-index:20}body.driver-seat #pause-overlay b{font-size:15px!important}body.driver-seat #pause-overlay span{font-size:10px!important}body.driver-seat #atp-voice-caption{top:20%!important;max-width:65%;background:#142421cf!important;color:#d9ddc2!important;font-size:11px!important}
+#driver-menu-dialog{width:min(540px,calc(100% - 24px));background:#172623;color:#d5ddc8;border-color:#77896b}#driver-menu-dialog h2{font-size:22px}#driver-menu-dialog small{font:11px monospace;letter-spacing:2px;color:#8fa286}#driver-menu-dialog>p{font-size:11px;color:#8a9d85;line-height:1.6}#driver-menu-close{background:none;border:0;font-size:25px;color:#b4c0a4}#driver-menu-grid,#driver-all-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}#driver-menu-grid button,#driver-all-controls button{min-height:42px;padding:7px;background:#293d33;color:#dbe0c7;border:1px solid #5c7459;font-size:12px}#driver-all-controls{margin-top:10px}#driver-menu-dialog details{margin-top:16px;font-size:12px}.driver-option{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12px}.driver-option input{width:18px!important;min-height:18px!important;margin:0!important}
+body.driver-seat [hidden]{display:none!important}@media(max-width:600px){body.driver-seat #driver-tools{left:8px;right:8px;gap:4px}#driver-tools>span{flex:1;font-size:10px}#driver-tools small{display:none}body.driver-seat #driver-tools button{min-height:34px;padding:5px 8px;font-size:10px}body.driver-seat #driver-context{bottom:max(9px,env(safe-area-inset-bottom));padding:8px 10px}#driver-control-note{font-size:9px}body.driver-seat #driver-caption{top:9%;font-size:10px;max-width:85%}body.driver-seat #driver-checklist{right:8px;top:50px;width:min(270px,calc(100% - 16px))}#driver-targets button{width:42px;height:42px;min-height:42px}#driver-targets button i{width:8px;height:8px}}
+body.driver-seat #scene{touch-action:none}
+@media(pointer:coarse){#driver-targets button{width:44px;height:44px;min-height:44px}body.driver-seat #driver-tools button{min-height:40px}#driver-control-actions button{min-height:44px}}
+@media(max-height:500px) and (orientation:landscape){body.driver-seat #driver-context{width:385px;bottom:7px;padding:7px 10px}#driver-control-note{display:none}#driver-control-actions{margin-top:5px}#driver-control-actions button{min-height:35px}body.driver-seat #driver-tools button{min-height:30px}body.driver-seat #driver-checklist{max-height:calc(100% - 65px)}body.driver-seat #driver-caption{top:14%;max-width:55%}}
+
 </style></head>
 <body class="df11g-mode">
   <header class="topbar">
@@ -1956,7 +1969,65 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
 
 </script><script>
 (function(root){
+  'use strict';
+  const I=typeof module!=='undefined'&&module.exports?require('./immersion.js'):root.RailImmersion;
+  function ensure(s){
+    if(s.train.id!=='HXD3D')return null;
+    s.driverMode=true;s.immersive=true;
+    if(!s.driver){s.driver={key:false,notch:0,trainCylinder:0,locoCylinder:0,charge:0,permit:false,brakeTest:false};s.independentBrake=50;s.brakeValve=32;s.lever=0;s.pipe=480;s.cylinder=80;s.autoDoors=false;s.pendingDeparture=false;s.message='接通司机钥匙，按流程逐项整备。';}
+    return s.driver;
+  }
+  function reject(s,message){s.message=message;return false;}
+  function checklist(s){const d=ensure(s),e=I.ensure(s);if(!d)return [];
+    return [{id:'key',label:'接通司机钥匙',done:d.key},{id:'register',label:'确认车次注册',done:e.registration.status==='success'},{id:'connect',label:'确认列尾连接',done:e.tail.status==='success'},{id:'pantograph',label:'升受电弓',done:s.pantograph},{id:'breaker',label:'闭合主断路器',done:s.breaker},{id:'forward',label:'换向器前进位',done:s.forward},{id:'doors',label:'关闭车门并确认锁闭',done:!s.doors&&s.doorState!=='closing'},{id:'depart',label:'确认发车许可',done:d.permit},{id:'brake-release',label:'自阀回运转位，等待列车管充风',done:s.brakeValve===0&&s.pipe>=565},{id:'independent-release',label:'单阀缓解',done:!(s.independentBrake>0)&&d.locoCylinder<15}];
+  }
+  function action(s,id,P){const d=ensure(s);if(!d)return false;if(s.paused&&id!=='emergency')return reject(s,'已暂停，请先继续驾驶');
+    if(id==='key'){if(s.v>.1||s.lever>0||s.breaker||s.pantograph)return reject(s,'先停车、收牵引、断主断并降弓，再操作钥匙');d.key=!d.key;s.message=d.key?'司机钥匙接通 · 请确认车次与列尾':'司机钥匙断开';return true;}
+    if(id==='emergency'){P.emergency(s);d.notch=0;return true;}
+    if(!d.key)return reject(s,'请先接通司机钥匙');
+    if(id==='register')return I.register(s);
+    if(id==='connect')return I.connect(s);
+    if(['pantograph','breaker','forward'].includes(id)){
+      const e=I.ensure(s);if(id==='pantograph'&&!s.pantograph&&(e.registration.status!=='success'||e.tail.status!=='success'))return reject(s,'先确认车次注册与列尾连接');if(id==='forward'&&!s.forward&&!s.breaker)return reject(s,'先升弓并闭合主断，再设前进位');
+      if(s.lever>0)return reject(s,'司控器先回惰行，再操作设备');
+      if(id==='pantograph'&&s.pantograph&&s.breaker)return reject(s,'降弓前先断开主断路器');
+      if(id==='forward'&&s.v>.1)return reject(s,'换向器仅允许停车后操作');
+      const result=P.equipment(s,id);if(result)s.message=({pantograph:s.pantograph?'受电弓升起':'受电弓降下',breaker:s.breaker?'主断路器闭合':'主断路器断开',forward:s.forward?'换向器前进位':'换向器中立位'})[id];return result;
+    }
+    if(id==='doors')return P.toggleDoors(s);
+    if(id==='depart'){
+      if(s.phase==='running'&&d.permit)return true;const remaining=checklist(s).filter(x=>!['depart','brake-release','independent-release'].includes(x.id)&&!x.done);if(remaining.length)return reject(s,remaining[0].label);
+      d.permit=true;s.pendingDeparture=false;return P.depart(s);
+    }
+    if(id==='power-up'||id==='power-down'){
+      if(id==='power-up'&&(s.emergency||s.phase!=='running'||s.doors||!s.pantograph||!s.breaker||!s.forward||s.brakeValve>0||s.independentBrake>0||s.cylinder>25||d.trainCylinder>25||d.locoCylinder>15))return reject(s,'牵引封锁 · 检查发车许可、门锁和制动缓解');
+      const n=Math.max(0,Math.min(8,Math.round(Math.max(0,s.lever)/12.5)+(id==='power-up'?1:-1)));P.setLever(s,n*12.5);d.notch=Math.round(Math.max(0,s.lever)/12.5);s.message=d.notch?'牵引 '+d.notch+' 级 · 力矩逐步建立':'司控器回惰行';return true;
+    }
+    if(id==='coast'){P.setLever(s,0);d.notch=0;s.message='司控器惰行 · 牵引切除';return true;}
+    if(['brake-up','brake-down','brake-release'].includes(id)){if((id==='brake-release'||id==='brake-down')&&s.phase==='ready'&&!d.permit)return reject(s,'先确认发车许可，再缓解制动');const levels=[0,16,32,48,64,80,100],at=levels.findIndex(n=>n>=s.brakeValve);P.setAirBrake(s,id==='brake-release'?0:levels[Math.max(0,Math.min(6,at+(id==='brake-up'?1:-1)))]);d.notch=0;d.brakeTest=true;s.message=s.brakeValve?'自阀制动 '+Math.round(s.brakeValve/16)+' 级 · 注意列车管减压':'自阀运转位 · 等待制动缸缓解';return true;}
+    if(['independent-up','independent-down','independent-release'].includes(id)){if(id!=='independent-up'&&s.phase==='ready'&&!d.permit)return reject(s,'先确认发车许可，再缓解单阀');s.independentBrake=id==='independent-release'?0:Math.max(0,Math.min(100,(s.independentBrake||0)+(id==='independent-up'?25:-25)));if(s.independentBrake>0){s.lever=0;d.notch=0;}s.message=s.independentBrake?'单阀制动 '+s.independentBrake+'%':'单阀缓解';return true;}
+    return false;
+  }
+  function brake(s,dt){const d=ensure(s);if(!d)return;
+    const demand=s.emergency?100:s.intervention?90:Math.max(0,s.brakeValve),targetPipe=s.emergency?0:600-demand*1.7;
+    const approach=(v,to,rate)=>v+(to-v)*(1-Math.exp(-dt/rate));
+    s.pipe=approach(s.pipe,targetPipe,s.brakeValve>0||s.emergency?1.5:3);
+    const cylinderDemand=Math.min(350,Math.max(0,(600-s.pipe)/170*350));
+    s.cylinder=approach(s.cylinder,s.emergency?450:cylinderDemand,s.brakeValve>0?1:2.5);
+    d.trainCylinder=approach(d.trainCylinder,s.cylinder,Math.min(5,1.0+(s.train.length||400)/250));
+    d.locoCylinder=approach(d.locoCylinder,(s.independentBrake||0)*3.5,1.0);
+    s.reservoir=approach(s.reservoir,d.key?900:780,12);d.notch=Math.round(Math.max(0,s.lever)/12.5);d.charge=Math.round(s.pipe);
+  }
+  function step(s,dt){const d=ensure(s);if(!d)return;d.notch=Math.round(Math.max(0,s.lever)/12.5);}
+  function feedback(s){const d=ensure(s);if(!d)return '';if(s.emergency)return '紧急制动 · 停稳后才可缓解';if(s.paused)return '驾驶已暂停';const todo=checklist(s).find(x=>!x.done);if(s.phase==='ready'&&todo)return todo.label;if(s.phase==='ready')return '整备完成 · 确认发车许可';if(s.brakeValve>0)return '列车制动 · 列车管 '+Math.round(s.pipe)+' kPa';if(s.independentBrake>0)return '机车单独制动';if(s.cylinder>25||d.trainCylinder>25)return '制动缓解中 · 等待压力下降';return d.notch?'牵引 '+d.notch+' 级':s.v>.1?'惰行 · 观察前方信号':'司控器惰行';}
+  function practiceRoute(){return {id:'driver-practice',name:'HXD3D · 司机出乘练习',line:'2.4 km独立模拟区间',distanceStatus:'独立驾驶练习',max:80,names:['出乘起点','练习终点'],km:[0,2.4],departureTrack:1,stationStyles:['county','city'],regions:[{from:0,to:1.5,type:'suburb'},{from:1.5,to:2.5,type:'city'}],sceneryVersion:1,bridges:[],curves:[],tunnels:[],stationTracks:[{platform:1},{platform:1}]};}
+  const api={ensure,action,step,brake,checklist,feedback,practiceRoute};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.RailDriver=api;
+})(globalThis);
+
+</script><script>
+(function(root){
   const Immersion=typeof module!=='undefined'&&module.exports?require('./immersion.js'):root.RailImmersion;
+  const Driver=typeof module!=='undefined'&&module.exports?require('./driver-controls.js'):root.RailDriver;
   const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
   const restrictionCache=new WeakMap();
   function restrictionsFor(route){if(!restrictionCache.has(route))restrictionCache.set(route,[...(route.tunnels||[]).map(r=>({...r,kind:'隧道'})),...(route.curves||[]).map(r=>({...r,kind:'曲线'})),...(route.sections||[]).map(r=>({...r,kind:'区间'}))]);return restrictionCache.get(route);}
@@ -2012,6 +2083,7 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
     return {base,permitted,target:d<1200?0:Math.min(base,eventTarget,bridge?.limit||Infinity),brakeDistance:(s.v/3.6)**2/(2*0.65),switchLocked:d<1200||s.switchPassed,bridge,event:notice||event};
   }
   function depart(s){
+    if(s.driverMode&&(!s.driver?.permit||Driver.checklist(s).some(x=>!['depart','brake-release','independent-release'].includes(x.id)&&!x.done))){s.message='请在司机流程中确认发车许可';return false;}
     if(s.phase==='complete')return false;
     if(s.emergency)return false;
     if(s.world?.electrified===false&&s.train.kind!=='diesel'){s.message='当前线路未电气化，请选择内燃机车或在环境中启用接触网。';return false;}
@@ -2035,10 +2107,12 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
     if(s.phase!=='running'){s.message='请先开始驾驶或继续下一站。';return;}
     if((s.doors||!s.breaker||!s.pantograph||!s.forward)&&value>0){s.message='牵引条件不满足，请检查车门、升弓、合闸和方向。';return;}
     if(s.brakeValve>0&&value>0){s.message='请先将列车制动阀回运转位、缓解制动。';return;}
-    s.lever=clamp(value,-100,100);
+    if(s.driverMode&&value>0&&(!s.driver?.key||s.independentBrake>0||s.cylinder>25||s.driver.trainCylinder>25||s.driver.locoCylinder>15)){s.message='制动未完全缓解，牵引封锁';return;}
+    s.lever=s.driverMode?Math.round(clamp(value,0,100)/12.5)*12.5:clamp(value,-100,100);
   }
   function setAirBrake(s,value){value=Number(value);if(!Number.isFinite(value))return;s.brakeValve=clamp(value,0,100);if(s.brakeValve>0)s.lever=Math.min(0,s.lever);s.message=s.brakeValve>0?'列车制动阀施加制动，注意列车管减压和制动缸压力。':'列车制动阀回运转位，制动逐渐缓解。';}
   function equipment(s,key){
+    if(s.driverMode&&!s.driver?.key){s.message='请先接通司机钥匙';return false;}
     const electric=s.train.kind!=='diesel',neutral=electric&&s.world?.electrified!==false&&s.route.neutralSections?.find(n=>s.x>=n.start*1000&&s.x<=n.end*1000+(s.train.length||0));
     if(electric&&s.world?.electrified===false&&(key==='breaker'||key==='pantograph')){s.message='当前为非电气化线路，请先在环境中设置接触网。';return false;}
     if(neutral&&((key==='breaker'&&!s.breaker)||(key==='pantograph'&&!s.pantograph&&neutral.lowerPantograph))){s.message='全列尚未通过教学分相区，请保持断电惰行。';return false;}
@@ -2050,7 +2124,7 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
   }
   function toggleDoors(s){
     if(s.v>0.1){s.message='列车运行中，车门保持锁闭。';return false;}
-    if(s.immersive){if(s.doors)return Immersion.requestClose(s);s.doors=true;s.doorState='open';s.doorsLocked=false;s.pendingDeparture=false;s.message='车门开启，开始乘降';return true;}
+    if(s.immersive){if(s.doors)return Immersion.requestClose(s);s.doors=true;if(s.driverMode)s.driver.permit=false;s.doorState='open';s.doorsLocked=false;s.pendingDeparture=false;s.message='车门开启，开始乘降';return true;}
     s.doors=!s.doors;if(s.doors)s.lever=Math.min(0,s.lever);
     s.message=s.doors?'车门已打开，牵引已封锁。':'车门已关闭。';return true;
   }
@@ -2068,14 +2142,17 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
     s.operatingElapsed=(s.operatingElapsed??s.worldElapsed??0)+dt;
     s.worldElapsed=(s.worldElapsed||0)+dt;
     Immersion.step(s,dt);
+    if(s.driverMode)Driver.step(s,dt);
     if(s.pendingDeparture&&!s.doors){s.pendingDeparture=false;depart(s);}
     if(Immersion.boarding(s)){
       s.boardingProgress=Math.min(1,(s.boardingProgress||0)+dt/24);
       s.boarded=Math.floor(s.boardingProgress*Math.min(s.train.cars*8,90));s.alighted=s.phase==='ready'?0:Math.floor(s.boardingProgress*Math.min(s.train.cars*6,70));
     }
+    if(s.driverMode)Driver.brake(s,dt);else{
     const brakeDemand=s.emergency?100:s.intervention?90:Math.max(s.brakeValve,Math.max(0,-s.lever));
     s.cylinder+=(brakeDemand*(s.emergency?4.5:3.5)-s.cylinder)*Math.min(1,dt/(s.train.brakeResponse||1.4));
     s.pipe+=(600-brakeDemand*(s.emergency?6:1.7)-s.pipe)*Math.min(1,dt/1.8);
+    }
     const rpmTarget=s.pantograph?430+Math.max(0,s.lever)*5.7:0;
     s.rpm+=rpmTarget>s.rpm?Math.min(dt*180,rpmTarget-s.rpm):-Math.min(dt*240,s.rpm-rpmTarget);
     if(s.phase!=='running')return;
@@ -2084,7 +2161,7 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
     // A small anticipation margin prevents a frame delay from crossing the braking curve.
     const traffic=Immersion.trafficLimit(s);s.intervention=(s.atp||traffic.occupied)&&(s.v>l.permitted+0.5||s.intervention&&s.v>Math.max(0,l.permitted-2)||d<12);
     let acceleration;
-    const powered=s.pantograph&&s.breaker&&s.forward&&!s.doors&&!s.emergency&&!s.intervention&&s.brakeValve===0&&!(s.independentBrake>0)&&s.lever>0;
+    const released=!s.driverMode||(s.cylinder<25&&s.driver.trainCylinder<25&&s.driver.locoCylinder<15),powered=released&&s.pantograph&&s.breaker&&s.forward&&!s.doors&&!s.emergency&&!s.intervention&&s.brakeValve===0&&!(s.independentBrake>0)&&s.lever>0;
     const target=powered&&s.v<s.train.max?s.lever/100:0;
     const previous=Number.isFinite(s.traction)?s.traction:0;
     // Tractive effort builds progressively; cutting power or braking takes effect
@@ -2092,6 +2169,7 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
     s.traction=target>previous?Math.min(target,previous+dt*.35):target;
     if(s.emergency)acceleration=-1.2;
     else if(s.intervention)acceleration=-0.92;
+    else if(s.driverMode)acceleration=s.traction*s.train.accel*Math.max(0,1-s.v/s.train.max)-(s.driver.trainCylinder/350*.78+s.cylinder/350*.10+s.driver.locoCylinder/350*.17)-(s.v>0?.012+.0000018*s.v*s.v:0);
     else if(s.brakeValve>0)acceleration=-s.cylinder/350*.85;
     else if(s.independentBrake>0)acceleration=-(s.independentBrake/100)*.60;
     else if(s.lever<0)acceleration=s.lever/100*1.05;
@@ -2101,7 +2179,7 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
     if(d<500)s.switchPassed=true;
     if(s.v<0.5&&remaining(s)<30&&s.x<=s.route.km[s.next]*1000+30){
       s.v=0;s.lever=0;s.intervention=false;s.stops++;
-      s.phase=s.next===s.route.names.length-1?'complete':'arrived';s.doors=s.autoDoors!==false;s.boardingProgress=0;s.boarded=0;s.alighted=0;
+      if(s.driverMode)s.driver.permit=false;s.phase=s.next===s.route.names.length-1?'complete':'arrived';s.doors=s.autoDoors!==false;s.boardingProgress=0;s.boarded=0;s.alighted=0;
       s.message=s.phase==='complete'?'本次运行已完成。可手动开门办理乘降。':'已停靠 '+s.route.names[s.next]+'，请手动开门乘降，关门后继续出发。';
     }else if(s.x>s.route.km[s.next]*1000+30){
       s.phase='missed';s.lever=0;s.message='越过停车位置，请重新开始本次运行。';s.penalties++;
@@ -2239,6 +2317,50 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
     g.traverse(o=>{if(o!==g){o.position.x=-o.position.x;o.quaternion.y=-o.quaternion.y;o.quaternion.z=-o.quaternion.z;}if(o.isMesh){o.receiveShadow=true;o.castShadow=false;}});return g;
   }
   root.RailHXD3DCab={create};
+})(globalThis);
+
+</script><script>
+(function(root){
+  'use strict';
+  function create({THREE:T,box,cyl,rod,label,texture,dial,state,screens}){
+    const g=new T.Group();g.name='hxd3d-driver-cab';g.userData.version=2;g.userData.targets=[];
+    const paint=new T.MeshStandardMaterial({color:'#85918b',metalness:.12,roughness:.69}),black=new T.MeshStandardMaterial({color:'#172328',metalness:.2,roughness:.6});
+    const tex=texture(512,512,(c,w,h)=>{c.fillStyle='#829087';c.fillRect(0,0,w,h);let n=397;for(let i=0;i<12000;i++){n=(n*1664525+1013904223)>>>0;c.fillStyle=i%2?'#c2c5b620':'#263d342a';c.fillRect(n%w,(n>>>12)%h,1,1);}});tex.wrapS=tex.wrapT=T.RepeatWrapping;paint.map=tex;
+    const tag=(p,text,w,h,x,y,z,bg='#283936')=>{const m=label(p,text,w,h,x,y,z,'#cbd0bc',bg);m.rotation.y=Math.PI;return m;};
+    function rounded(p,w,h,depth,x,y,z,mat,r=.025,name=''){
+      const s=new T.Shape(),a=-w/2,b=-h/2;s.moveTo(a+r,b);s.lineTo(a+w-r,b);s.quadraticCurveTo(a+w,b,a+w,b+r);s.lineTo(a+w,b+h-r);s.quadraticCurveTo(a+w,b+h,a+w-r,b+h);s.lineTo(a+r,b+h);s.quadraticCurveTo(a,b+h,a,b+h-r);s.lineTo(a,b+r);s.quadraticCurveTo(a,b,a+r,b);
+      const geo=new T.ExtrudeGeometry(s,{depth,bevelEnabled:true,bevelThickness:.006,bevelSize:.007,bevelSegments:2,steps:1,curveSegments:5}),m=new T.Mesh(geo,typeof mat==='object'?mat:new T.MeshStandardMaterial({color:mat,roughness:.65}));m.position.set(x,y,z);m.name=name;p.add(m);return m;
+    }
+    function deck(p,pts,y,depth,mat,name=''){const s=new T.Shape();pts.forEach(([x,z],i)=>i?s.lineTo(x,-z):s.moveTo(x,-z));s.closePath();const geo=new T.ExtrudeGeometry(s,{depth,bevelEnabled:true,bevelSize:.04,bevelThickness:.018,bevelSegments:4}),m=new T.Mesh(geo,mat);m.rotation.x=-Math.PI/2;m.position.y=y;m.name=name;p.add(m);return m;}
+    function target(o,id,title){o.userData.controlId=id;o.userData.action=id;g.userData.targets.push({object:o,id,title});return o;}
+    const wall='#bdc2b8';box(g,3.4,.12,4.9,0,1.0,-.6,'#2b3839');box(g,3.4,.12,4.9,0,4.36,-.6,wall);
+    for(const side of [-1,1]){box(g,.15,.97,4.7,side*1.61,1.55,-.65,'#98a59c');box(g,.13,.25,4.7,side*1.62,4.15,-.65,wall);for(const z of [-2.8,-1.26,1.52])box(g,.12,2,.1,side*1.61,3.08,z,'#a1aaa0');for(const y of [2.25,3.97])box(g,.07,.05,2.55,side*1.54,y,.07,'#263535');rod(g,[side*1.47,1.4,-1.16],[side*1.47,2.35,-1.16],.023,'#acb4a3');const p=box(g,.14,1.57,.13,side*1.49,3.23,1.53,'#a6afa3');p.rotation.z=side*.07;}
+    box(g,3.3,.23,.22,0,4.11,1.6,wall);box(g,3.2,.13,.18,0,2.43,1.62,'#7e8c80');for(const y of [2.54,3.98])box(g,3.08,.042,.075,0,y,1.65,'#172626');box(g,.07,1.47,.12,-.08,3.26,1.66,'#a5b0a5');box(g,.013,1.44,.13,-.08,3.26,1.64,'#d3d7c6');
+    for(const x of [-.82,.72]){box(g,1.27,.25,.03,x,3.88,1.42,'#2b3e35');const w=new T.Group();w.position.set(x-.36,2.55,1.68);w.userData.wiper=true;rod(w,[0,0,0],[.54,.39,0],.009,'#172626');rod(w,[.31,.23,0],[.86,.48,0],.012,'#101d20');g.add(w);}
+    const outline=[[-1.46,-.10],[-1.45,.89],[-1.19,1.23],[-.55,1.36],[.55,1.36],[1.20,1.20],[1.46,.85],[1.47,-.12],[.80,-.35],[-.80,-.35]];
+    deck(g,outline,1.20,.77,black,'driver-console-shell');deck(g,[[-1.50,-.12],[-1.47,.96],[-1.16,1.27],[-.55,1.4],[.55,1.4],[1.20,1.24],[1.5,.9],[1.52,-.13],[.84,-.43],[.25,-.45],[-.24,-.45],[-.84,-.39]],2.0,.095,paint,'driver-desk-surface');
+    for(const x of [-1.06,1.04]){rounded(g,.61,.69,.10,x,1.57,-.13,paint,.055);for(let i=0;i<6;i++)box(g,.38,.013,.022,x,1.4+i*.037,-.15,'#1e3030');}
+    const fascia=rounded(g,2.90,.59,.17,0,2.35,1.12,paint,.055,'driver-instrument-fascia');fascia.rotation.x=-.16;rounded(g,2.78,.49,.015,0,2.38,1.095,black,.035);
+    function monitor(x,z,yaw,w,h,type){const m=new T.Group();m.position.set(x,2.42,z);m.rotation.set(-.16,yaw,0);g.add(m);rounded(m,w+.06,h+.08,.065,0,0,0,black,.02);const tex=texture(1024,720,(c,W,H)=>{c.fillStyle='#08151b';c.fillRect(0,0,W,H);}),f=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:tex}));f.position.z=-.011;f.rotation.y=Math.PI;m.add(f);screens.push({texture:tex,type,driver:true,hxd:true});for(let i=0;i<8;i++)box(m,.025,.018,.014,-w*.43+i*w*.122,-h*.5-.025,-.016,'#6d7e72');for(const xx of [-w/2-.018,w/2+.018])for(let i=0;i<5;i++)box(m,.011,.018,.01,xx,-h*.36+i*h*.18,-.014,'#728676');target(m,({LKJ:'monitor',TCMS:'systems',CIR:'register',TAIL:'connect'})[type],({LKJ:'运行监控',TCMS:'机车状态',CIR:'车次注册',TAIL:'列尾连接'})[type]);}
+    monitor(.38,1.05,0,.59,.40,'LKJ');monitor(-.31,1.05,0,.52,.40,'TCMS');monitor(1.16,.78,-.25,.36,.31,'CIR');monitor(-1.18,.77,.25,.35,.30,'TAIL');
+    dial(g,-.77,2.43,1.0,'列车管','kPa',1000);dial(g,-1.07,2.43,1.0,'总风缸','kPa',1000);
+    function valve(x,z,title,id,red){const h=new T.Group();h.position.set(x,2.16,z);g.add(h);deck(h,[[-.17,-.18],[-.17,.18],[.17,.18],[.17,-.18]],-.02,.035,black);cyl(h,.09,.11,.055,0,.03,0,'#3e4b46',32);cyl(h,.023,.027,.17,0,.13,0,'#9ca89b',20);const pivot=new T.Group();pivot.position.y=.17;pivot.userData.driverHandle=id;h.add(pivot);rod(pivot,[0,0,0],[.14,0,0],.016,'#8b998f');rounded(pivot,.21,.045,.065,.13,0,-.027,red?'#853a2c':black,.017);tag(h,title,.24,.05,0,.022,-.23);target(h,id,title);h.scale.set(.82,.82,.82);return h;}
+    valve(.87,.10,'自阀','brake-up',true);valve(.50,.12,'单阀','independent-up',false);
+    const c=new T.Group();c.position.set(-.77,2.16,.05);g.add(c);deck(c,[[-.19,-.21],[-.19,.24],[.19,.24],[.19,-.21]],-.02,.04,black);for(let i=0;i<=8;i++){box(c,.033,.006,.006,-.12,.035,-.14+i*.036,'#b9c8b1');tag(c,String(i),.025,.02,-.16,.037,-.14+i*.036);}const lever=new T.Group();lever.position.set(.015,.03,0);lever.userData.driverHandle='power-up';c.add(lever);lever.scale.set(.83,.83,.83);cyl(lever,.025,.03,.19,0,.10,0,'#8d9a90');rounded(lever,.20,.065,.085,0,.20,-.04,black,.022);target(c,'power-up','司控器');tag(c,'司机控制器',.32,.05,0,.025,-.27);
+    valve(-1.16,.14,'换向器','forward',false).scale.set(.68,.68,.68);
+    box(g,1.0,.035,.17,-.02,2.18,.74,black);for(const [id,title,x,col]of [['key','司机钥匙',.92,'#b7b09b'],['pantograph','受电弓',-.54,'#6b9276'],['breaker','主断',-.80,'#648770'],['doors','车门',-1.06,'#698e76'],['wipers','雨刷',.65,'#b2b099'],['horn','鸣笛',1.22,'#b8a55b'],['emergency','紧急',1.31,'#a63928']]){const t=new T.Group();t.position.set(x,2.18,id==='emergency'?-.09:.55);g.add(t);cyl(t,.052,.058,.025,0,0,0,'#283a35',24);const moving=new T.Group();moving.userData.driverSwitch=id;t.add(moving);cyl(moving,.035,.04,.035,0,.025,0,col,20);if(id!=='horn'&&id!=='emergency')box(moving,.023,.046,.045,0,.055,0,'#bfc7b3');target(t,id,title);tag(t,title,.19,.045,0,.004,-.12);}
+    for(let i=0;i<7;i++){const t=box(g,.018,.055,.027,.33-i*.11,2.22,.73,'#b8c2ae');t.rotation.x=.2;}tag(g,'HXD3D · 司机操纵台',.54,.065,0,2.15,.92);tag(g,'和 谐',.29,.065,0,4.03,1.50,'#6c7b70');const start=box(g,.075,.035,.075,.33,2.17,.53,'#49734e');target(start,'depart','发车许可');tag(g,'发车确认',.22,.044,.33,2.15,.41);
+    box(g,3.2,2.95,.12,0,2.65,-2.95,wall);rounded(g,.68,2.15,.035,-.70,2.52,-2.86,'#a3b09f',.035);tag(g,'机械间',.31,.09,-.70,3.1,-2.8,'#7b8b7d');
+    for(const x of [-.89,.62]){box(g,.59,.12,.59,x,1.53,-1.39,'#283f40');const b=rounded(g,.57,.67,.14,x,1.91,-1.72,'#2c4345',.055);b.rotation.x=-.12;cyl(g,.065,.12,.42,x,1.25,-1.39,'#53675c');for(const side of [-1,1])box(g,.065,.055,.47,x+side*.33,1.80,-1.41,'#1c3030');}
+    for(let i=0;i<3;i++){const p=box(g,.13,.055,.23,.33-i*.2,1.11,-.17,'#182b2a');p.rotation.x=.15;}rounded(g,.38,.07,.24,0,4.24,-.23,'#d4d9bf',.025);const lamp=new T.PointLight('#e5e3cd',.40,4);lamp.position.set(.2,3.65,-.5);g.add(lamp);g.userData.cabLamp=lamp;g.traverse(o=>{if(o.isMesh){o.castShadow=false;o.receiveShadow=true;}});return g;
+  }
+  function paintDisplay(c,type,s){const d=s.driver||{},e=s.equipment||{};c.fillStyle='#08141b';c.fillRect(0,0,512,400);c.strokeStyle='#3a5551';c.strokeRect(10,10,492,380);c.fillStyle='#9fb4a4';c.font='18px sans-serif';c.fillText('HXD3D　'+({LKJ:'运行监控',TCMS:'机车状态',CIR:'无线通信',TAIL:'列尾装置'})[type],22,38);c.beginPath();c.moveTo(15,51);c.lineTo(497,51);c.stroke();
+    if(type==='LKJ'){const limit=Math.floor(root.RailPhysics.limits(s).permitted),dist=root.RailPhysics.remaining(s);c.fillStyle=s.v>limit+2?'#e9a171':'#dde5b0';c.font='98px monospace';c.fillText(String(Math.round(s.v)),27,157);c.font='22px monospace';c.fillStyle='#93a89c';c.fillText('km/h',219,156);c.fillStyle='#91bc86';c.font='30px monospace';c.fillText('允许 '+limit,28,213);c.fillStyle='#c5ceba';c.font='24px sans-serif';c.fillText(s.route.names[s.next],28,260);c.font='26px monospace';c.fillText((dist/1000).toFixed(2)+' km',28,303);c.font='18px monospace';c.fillText(s.service||'',28,350);c.strokeStyle='#b4b77b';c.beginPath();c.moveTo(313,100);c.lineTo(351,100);c.lineTo(405,180);c.lineTo(470,317);c.stroke();}
+    else if(type==='TCMS'){const rows=[['钥匙',d.key?'接通':'断开'],['受电弓',s.pantograph?'升起':'降下'],['主断',s.breaker?'闭合':'断开'],['换向',s.forward?'前进':'中立'],['牵引',Math.round(Math.max(0,s.lever)/12.5)+' 级'],['列车管',Math.round(s.pipe)+' kPa'],['制动缸',Math.round(s.cylinder)+' kPa'],['机车制动',Math.round(d.locoCylinder||0)+' kPa'],['门锁',s.doors?'未锁闭':'已锁闭']];rows.forEach(([a,b],i)=>{c.font='20px sans-serif';c.fillStyle='#8fa99b';c.fillText(a,25,80+i*33);c.fillStyle='#cdd5b8';c.fillText(b,268,80+i*33);});}
+    else if(type==='CIR'){c.fillStyle='#bfc9bc';c.font='24px sans-serif';c.fillText('车次号',28,96);c.font='58px monospace';c.fillStyle='#d5dcaf';c.fillText(s.service||'未填写',28,170);c.font='24px sans-serif';c.fillStyle=e.registration?.status==='success'?'#9eb981':'#c6aa6e';c.fillText(e.registration?.status==='success'?'车次号注册成功':'等待司机确认注册',28,232);c.fillStyle='#789684';c.font='18px sans-serif';c.fillText('点击通信终端确认',28,334);}
+    else{c.fillStyle='#cad4b7';c.font='28px sans-serif';c.fillText(e.tail?.status==='success'?'列尾连接成功':e.tail?.status==='connecting'?'正在建立连接':'列尾尚未连接',25,126);c.font='34px monospace';c.fillText(Math.round(s.pipe)+' kPa',25,212);c.fillStyle='#809c8a';c.font='18px sans-serif';c.fillText('列车管压力 · 本地模拟',25,250);c.fillText('点击终端连接',25,334);}
+  }
+  root.RailHXD3DCab={create,paintDisplay};
 })(globalThis);
 
 </script><script>
@@ -2652,7 +2774,8 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
     function laySleepers(s,start,end,side=0,stop=null,departureTrack=null){
       if(end<=start)return;const spacing=.6,first=Math.ceil(start/spacing)*spacing,count=Math.max(0,Math.ceil((end-first)/spacing));if(!count)return;
       const ties=new T.InstancedMesh(boxGeo(2.65,.18,.27),sleeperMat,count),dummy=new T.Object3D();let index=0;ties.name='track-sleepers';ties.userData={start,end,spacing,side,stop,departureTrack};ties.frustumCulled=false;
-      for(let z=first;z<end&&index<count;z+=spacing){const p=Path.sleeperPoint(s,z,side,stop,departureTrack);dummy.position.set(p.x,p.y,z-origin);dummy.rotation.set(p.pitch,p.yaw,0,'YXZ');dummy.updateMatrix();ties.setMatrixAt(index++,dummy.matrix);}ties.count=index;ties.instanceMatrix.needsUpdate=true;ties.receiveShadow=true;world.add(ties);
+      const fittings=new T.InstancedMesh(boxGeo(.22,.045,.30),black,count*2);fittings.name='rail-fasteners';fittings.frustumCulled=false;let fixing=0;
+      for(let z=first;z<end&&index<count;z+=spacing){const p=Path.sleeperPoint(s,z,side,stop,departureTrack);dummy.position.set(p.x,p.y,z-origin);dummy.rotation.set(p.pitch,p.yaw,0,'YXZ');dummy.updateMatrix();ties.setMatrixAt(index++,dummy.matrix);for(const offset of [-.7175,.7175]){dummy.position.set(p.x+Math.cos(p.yaw)*offset,p.y+.11,z-origin-Math.sin(p.yaw)*offset);dummy.updateMatrix();fittings.setMatrixAt(fixing++,dummy.matrix);}}ties.count=index;ties.instanceMatrix.needsUpdate=true;ties.receiveShadow=true;world.add(ties);fittings.count=fixing;fittings.instanceMatrix.needsUpdate=true;world.add(fittings);
     }
     function rails(parent,points){lineStrip(parent,points,5.6,-.08,ballastMat);lineStrip(parent,points,4.4,.03,ballastMat);for(const side of [-.7175,.7175]){const shifted=points.map(p=>({...p,x:p.x+Math.cos(p.yaw||0)*side,z:p.z-Math.sin(p.yaw||0)*side}));lineStrip(parent,shifted,.095,.21,railMat);lineStrip(parent,shifted,.15,.12,mat('#575e5b',.65,.5));}}
     function turnoutDetail(s,z,stop=null,departureTrack=null){
@@ -2772,6 +2895,7 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
     function updateCab(s){for(const dial of gauges){const value=dial.title==='列车管'?s.pipe:dial.title==='制动缸'?s.cylinder:dial.title==='总风缸'?s.reservoir:dial.title==='速度'?s.v:s.rpm;dial.needle.rotation.z=(130-Math.min(1,value/dial.max)*260)/180*Math.PI;}
       if(cab.children[0]?.userData.controller)cab.children[0].userData.controller.rotation.x=-s.lever/100*.35;
       if(screens.length&&Math.floor(performance.now()/200)!==screens[0].last){for(const screen of screens){screen.last=Math.floor(performance.now()/200);const c=screen.texture.image.getContext('2d'),w=screen.texture.image.width,h=screen.texture.image.height,k=w/512;c.setTransform(k,0,0,h/400,0,0);c.fillStyle='#0c1e2d';c.fillRect(0,0,512,400);
+        if(screen.driver){root.RailHXD3DCab.paintDisplay(c,screen.type,s);screen.texture.needsUpdate=true;continue;}
         if(screen.hxd){
           const e=root.RailImmersion.ensure(s),limits=RailPhysics.limits(s);c.fillStyle='#81b6cf';c.font='22px sans-serif';c.fillText('HXD3D  /  '+screen.type,22,34);c.strokeStyle='#365970';c.strokeRect(14,49,484,333);
           if(screen.type==='LKJ'){
@@ -2806,6 +2930,7 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
       const cabPose=vehiclePoses[0],pitch=cabPose?.pitch||0;
       cab.visible=view==='cab';cab.position.set(x,height,front-origin-4.0);cab.rotation.order='YXZ';cab.rotation.set(pitch,yaw,0,'YXZ');
       if(cab.visible)cab.traverse(o=>{if(o.userData.wiper)o.rotation.z=s.world?.wipers?Math.sin((s.worldElapsed||0)*3.6)*.65:0;if(o.userData.handle==='power-up')o.rotation.x=-Math.max(0,s.lever)/100*.30;if(o.userData.handle==='brake-up')o.rotation.x=-s.brakeValve/100*.30;});
+      if(s.driverMode)cab.traverse(o=>{const id=o.userData.driverHandle;if(id==='power-up')o.rotation.x=-Math.max(0,s.lever)/100*.55;if(id==='brake-up')o.rotation.y=-s.brakeValve/100*.8;if(id==='independent-up')o.rotation.y=-(s.independentBrake||0)/100*.8;if(id==='forward')o.rotation.y=s.forward?.45:0;const sw=o.userData.driverSwitch;if(sw)o.rotation.x=(sw==='key'?s.driver?.key:sw==='pantograph'?s.pantograph:sw==='breaker'?s.breaker:sw==='doors'?!s.doors:sw==='wipers'?s.world?.wipers:false)?-.35:.35;});
       updateCab(s);look+=(lookTarget-look)*.12;
       const cam=new T.Vector3(),target=new T.Vector3();
       if(view==='cab'){const anchor=Path.cameraAnchor(s,'cab'),eye=anchor.z,angle=Path.angle(s,eye),side=s.train.id==='HXD3D'?-.30:-.28;cam.set(Path.offset(s,eye)+Math.cos(angle)*side,anchor.y,eye-origin-Math.sin(angle)*side);const dirYaw=angle+look;target.set(cam.x+Math.sin(dirYaw)*100,cam.y-1.35+anchor.grade*100,cam.z+Math.cos(dirYaw)*100);camera.fov=innerHeight>innerWidth?70:66;}
@@ -2819,7 +2944,15 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
       else{const span=Math.max(90,Math.min(700,s.train.length||s.train.cars*25.5));cam.set(x+span*.72,height+span*.21,front-origin-span*.45);target.set(Path.offset(s,front-span*.45),height+2.2,front-origin-span*.45);camera.fov=54;}
       const inTunnel=(s.route.tunnels||[]).find(t=>front>t.start*1000&&front<t.end*1000);
       if(['side','left','right'].includes(view)){let closeness=0;for(const t of s.route.tunnels||[]){const a=Path.smooth((front-(t.start*1000-160))/160),b=1-Path.smooth((front-t.end*1000)/160);closeness=Math.max(closeness,a*b);}if(closeness){const side=view==='left'?-1:1;cam.lerp(new T.Vector3(x+3.1*side,height+3.55,front-origin+6),closeness);target.lerp(new T.Vector3(x,height+2.3,front-origin-6),closeness);camera.fov=66+closeness*10;}}
-      if(view==='cab'&&s.train.id==='HXD3D'){const mode=api.cabLook||'forward';if(mode==='console'){cam.y-=.22;target.set(cam.x,cam.y-28,cam.z+100);camera.fov=innerHeight>innerWidth?76:72;}else if(mode==='left'||mode==='right'){const a=yaw+(mode==='left'?.90:-.90);target.set(cam.x+Math.sin(a)*100,cam.y-9,cam.z+Math.cos(a)*100);}else{target.y=cam.y-12;camera.fov=innerHeight>innerWidth?82:76;}}camera.position.copy(cam);camera.lookAt(target);camera.updateProjectionMatrix();
+      if(view==='cab'&&s.train.id==='HXD3D'){const mode=api.cabLook||'forward';if(mode==='console'){cam.y-=.22;target.set(cam.x,cam.y-28,cam.z+100);camera.fov=innerHeight>innerWidth?76:72;}else if(mode==='left'||mode==='right'){const a=yaw+(mode==='left'?.90:-.90);target.set(cam.x+Math.sin(a)*100,cam.y-9,cam.z+Math.cos(a)*100);}else{target.y=cam.y-12;camera.fov=innerHeight>innerWidth?82:76;}}if(view==='cab'&&s.driverMode){
+        const angle=Path.angle(s,front-5.15),eye=front-5.15,desk=api.driverView==='desk',portrait=innerHeight>innerWidth,offset=portrait?.30:.31;
+        cam.set(Path.offset(s,eye)+Math.cos(angle)*offset,Path.height(s,eye)+3.08,eye-origin-Math.sin(angle)*offset);
+        const yawAdjust=api.driverYaw||0,pitchAdjust=api.driverPitch||0,down=desk?.36:.20;
+        const shake=api.driverMotion&&!s.paused?Math.sin(s.x*3.5)*Math.min(.004,s.v*.00006):0;
+        cam.y+=shake;target.set(cam.x+Math.sin(angle+yawAdjust)*10,cam.y-Math.tan(down+pitchAdjust)*10+Path.grade(s,eye)*10,cam.z+Math.cos(angle+yawAdjust)*10);
+        camera.fov=portrait?76:desk?64:60;const model=cab.children[0];if(model?.userData.cabLamp)model.userData.cabLamp.intensity=s.driver?.key?.38:.07;
+      }
+      camera.position.copy(cam);camera.lookAt(target);camera.updateProjectionMatrix();
       const activeTunnel=inTunnel,seconds=(Number(s.clockBase)||0)+(Number(s.worldElapsed)||0);dayState=root.RailWorld?root.RailWorld.day(seconds):{night:false,daylight:1,twilight:0,hour:8,sunAngle:.52};
       // Clock-driven scene illumination. This is not a surveyed solar-position model.
       scene.background.copy(skyNight).lerp(skyDay,dayState.daylight).lerp(skyDusk,dayState.twilight*.30);scene.fog.color.copy(scene.background);scene.fog.density=activeTunnel?.0018:dayState.night?.0008:.0006;
@@ -2835,7 +2968,7 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
       let tunnelTarget=activeTunnel?1:0;for(const t of s.route.tunnels||[]){const a=t.start*1000,b=t.end*1000;if(front<a&&a-front<90)tunnelTarget=Math.max(tunnelTarget,(1-(a-front)/90)*.6);if(front>b&&front-b<80)tunnelTarget=Math.max(tunnelTarget,(1-(front-b)/80)*.6);}
       tunnelBlend+=(tunnelTarget-tunnelBlend)*.08;scene.background.lerp(new T.Color('#101820').convertSRGBToLinear(),tunnelBlend*.92);scene.fog.color.copy(scene.background);
       for(const lamp of stationLamps)if(lamp.building)lamp.material.emissiveIntensity=lightsOn?.75:0;
-      renderer.render(scene,camera);
+      renderer.render(scene,camera);root.RailDriverSeat?.frame(api,s);
       const d=RailPhysics.remaining(s),l=RailPhysics.limits(s),overpass=(s.route.overpasses||[]).find(t=>t.at*1000>front&&t.at*1000-front<900);
       if(guide){guide.hidden=false;guide.textContent=activeTunnel?'隧道内 · '+activeTunnel.name+' · '+activeTunnel.limit+' km/h':l.event?.kind==='隧道'&&l.event.start*1000-front<1500?'前方隧道入口 · '+l.event.limit+' km/h · 提前减速':overpass?'前方 '+Math.round(overpass.at*1000-front)+' m 公路跨线桥 · 沿桥下轨道通过':d<1600?(s.switchSide?'↗ 前方侧线进站 · 45 km/h':'↑ 保持正线进站')+(l.switchLocked?' · 道岔已锁闭':' · 可设置进路'):'3D 实时驾驶 · '+(s.train.kind==='diesel'?'内燃牵引':'电力牵引');}
     }
@@ -2846,7 +2979,7 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
     const settings=document.createElement('div');settings.id='render-settings';const qualityButton=document.createElement('button');qualityButton.textContent='1080P';qualityButton.addEventListener('click',()=>{quality=({smooth:'1080','1080':'4k','4k':'smooth',native:'4k'})[quality]||'1080';root.RailSim?.applyWorld({renderQuality:quality});lastSize='';resize();});const framing=document.createElement('button');framing.textContent='侧面：机车';framing.addEventListener('click',()=>{sideFraming=({near:'coach',coach:'full',full:'near'})[sideFraming];framing.textContent='侧面：'+({near:'机车',coach:'客车',full:'全列'})[sideFraming];root.RailSim?.setView('side');});settings.append(framing,qualityButton);host.append(settings);
     const valve=document.querySelector('.brake-valve');if(valve){document.querySelector('.dashboard').insertBefore(valve,document.querySelector('.switches'));valve.style.cssText='width:100%;flex-direction:row;gap:12px;border:0;padding:8px 0;color:#d9e4cf';valve.querySelector('input').style.cssText='flex:1;max-width:400px;min-width:80px';}
     canvas.addEventListener('webglcontextlost',event=>{event.preventDefault();guide.textContent='图形上下文暂时丢失，请刷新页面恢复';});
-    const ray=new T.Raycaster(),pointer=new T.Vector2();canvas.addEventListener('click',event=>{if(view!=='cab')return;const r=canvas.getBoundingClientRect();pointer.set((event.clientX-r.left)/r.width*2-1,-(event.clientY-r.top)/r.height*2+1);ray.setFromCamera(pointer,camera);for(const hit of ray.intersectObjects(cab.children,true)){let object=hit.object;while(object&&object!==cab){if(object.userData.action){root.RailImmersionUI?.action(object.userData.action);return;}if(object.userData.control){document.getElementById(object.userData.control)?.click();return;}object=object.parent;}}});
+    const ray=new T.Raycaster(),pointer=new T.Vector2();canvas.addEventListener('click',event=>{if(view!=='cab')return;const r=canvas.getBoundingClientRect();pointer.set((event.clientX-r.left)/r.width*2-1,-(event.clientY-r.top)/r.height*2+1);ray.setFromCamera(pointer,camera);for(const hit of ray.intersectObjects(cab.children,true)){let object=hit.object;while(object&&object!==cab){if(object.userData.action){if(state.driverMode)root.RailDriverSeat?.select(object.userData.controlId||object.userData.action);else root.RailImmersionUI?.action(object.userData.action);return;}if(object.userData.control){document.getElementById(object.userData.control)?.click();return;}object=object.parent;}}});
     const api={draw,setView(v){view=v;document.body.dataset.camera=v;},renderer,scene,camera,get view(){return view;},get stats(){return {renderWidth:renderDimensions.width,renderHeight:renderDimensions.height,meets4K:renderDimensions.meets4K,limited:renderDimensions.limited,meets1080:renderDimensions.meets1080,night:dayState.night,tracks:worldOptions(state).tracks,electrified:worldOptions(state).electrified,treeCount:worldOptions(state).treeCount,guideVisible:guideLine.visible,three:true,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vehicles:cars.length,doors:doorAssemblies.length,rainVisible:weatherScene.rain.visible,traffic:root.RailImmersion.traffic(state||{route:{km:[0,1]}}),passengersVisible:heads.visible,trackOffset:state?Path.offset(state,state.x):0,height:state?Path.height(state,state.x):0};}};
     Object.defineProperty(api,'vehiclePoses',{get:()=>vehiclePoses.map((p,i)=>({...p,renderedPosition:cars[i].group.position.toArray(),renderedPitch:cars[i].group.rotation.x,renderedYaw:cars[i].group.rotation.y}))});
     Object.defineProperty(api,'trackRange',{get:()=>({start:trackStart,end:trackEnd,origin})});
@@ -3065,18 +3198,19 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
   function validService(code){return typeof code==='string'&&/^[GDCZTKYSLV]?\d{1,5}$/.test(code);}
   const stations=RailNationalStations.stations,stationMap=new Map(stations.map(s=>[s.name,s]));
   let plan=read('.plan',null);if(plan?.version!==2)plan=null;
-  const defaultTrain=fleet.find(t=>t.id==='DF11G');
+  const defaultTrain=fleet.find(t=>t.id==='HXD3D');
   let initialTrain=fleet.find(t=>t.id===plan?.train)||defaultTrain;
   try{initialTrain=RailWorkshop.build(initialTrain,plan?.consist||RailWorkshop.defaults(initialTrain));}catch{initialTrain=RailWorkshop.normalize(defaultTrain);}
   let restoredRoute=LiaoningRoutes.resolve(plan?.route,P.presets);
   if(plan?.route?.id==='free'&&plan.route.distanceStatus!=='用户指定里程'){const from=stationMap.get(plan.route.names?.[0]),to=stationMap.get(plan.route.names?.at(-1));if(from&&to)restoredRoute={...P.makeRoute(from,to),departureTrack:plan.route.departureTrack||1};}
   if(plan?.route?.id==='bridge-practice')restoredRoute=P.bridgePractice();
+  if(plan?.route?.id==='driver-practice')restoredRoute=RailDriver.practiceRoute();
   if(plan?.route?.id==='hxd3d-experience')restoredRoute=RailImmersion.demoRoute();
   if(plan?.service&&plan.route?.serviceCode===plan.service&&serviceRecord(plan.service))restoredRoute={...RailServicePlan.route(serviceRecord(plan.service),RailNationalStations.stations,P),departureTrack:[1,2,3,4].includes(plan.route.departureTrack)?plan.route.departureTrack:1};
   else if(restoredRoute&&[1,2,3,4].includes(plan?.route?.departureTrack))restoredRoute={...restoredRoute,departureTrack:plan.route.departureTrack};
   if(restoredRoute&&restoredRoute.names.length===2&&plan?.route?.distanceStatus==='用户指定里程'&&Number.isFinite(plan.route.km?.[1])&&plan.route.km[1]>=8&&plan.route.km[1]<=15000)restoredRoute={...restoredRoute,km:[0,plan.route.km[1]],bridges:[],sceneryVersion:0,distanceStatus:'用户指定里程'};
-  let s=P.create(initialTrain,restoredRoute||DF11GRoute.route);
-  let worldSettings=RailWorld.normalize(read('.world',{}));
+  let s=P.create(initialTrain,restoredRoute||(plan?DF11GRoute.route:RailDriver.practiceRoute()));RailDriver.ensure(s);
+  let worldSettings=RailWorld.normalize(read('.world',!plan?{electrified:true,timeMode:'manual',manualSeconds:32400,greenGuide:false}:{}));
   function bindWorld(resetClock=true){s.world={...worldSettings};if(resetClock){s.clockBase=RailWorld.clockBase(worldSettings);s.worldElapsed=0;}s.passengerService=worldSettings.passengerService;}
   bindWorld();
   s.atp=read('.assist',false)===true;s.autoDoors=false;s.manualRoute=true;if(!s.atp)s.switchSide=false;
@@ -3131,7 +3265,7 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
   function pauseForDialog(dialog){pausedBeforeDialog=s.paused;s.paused=true;dialog.showModal();updateUi();}
   function resetRun(train,route,code){
     if(s.v>.1)throw Error('请先停车，再更换车型、车次或编组。');
-    s=P.create(RailWorkshop.normalize(train),structuredClone(route));bindWorld();s.atp=read('.assist',false)===true;s.autoDoors=false;s.manualRoute=true;if(!s.atp)s.switchSide=false;service=code;timeScale=1;lastFrame=performance.now();savePlan();renderPlan();
+    s=P.create(RailWorkshop.normalize(train),structuredClone(route));RailDriver.ensure(s);bindWorld();s.atp=read('.assist',false)===true;s.autoDoors=false;s.manualRoute=true;if(!s.atp)s.switchSide=false;service=code;timeScale=1;lastFrame=performance.now();savePlan();renderPlan();
   }
   $('setup-form').addEventListener('submit',event=>{
     event.preventDefault();const code=$('service-input').value.trim().toUpperCase();
@@ -3213,7 +3347,7 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
   $('start').addEventListener('click',()=>action(()=>{
     if(s.paused){s.paused=false;lastFrame=performance.now();if(s.phase==='running'){s.message='已继续驾驶，请控制油门与制动。';return;}}
     if(['complete','missed'].includes(s.phase)){endTutorial(false);resetRun(s.train,s.route,service);}
-    else P.depart(s);
+    else if(s.driverMode)RailDriver.action(s,'depart',P);else P.depart(s);
   }));
   function pause(){s.paused=!s.paused;lastFrame=performance.now();updateUi();}
   $('pause').addEventListener('click',pause);
@@ -3230,8 +3364,8 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
   $('horn').addEventListener('click',()=>{if(!soundEnabled){soundEnabled=true;setupAudio();$('sound').textContent='音效 开';$('sound').setAttribute('aria-label','关闭音效');}beep(370,.65);beep(466,.65);s.message='已鸣笛。';updateUi();});
   $('fullscreen').addEventListener('click',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch{s.message='当前浏览器暂不支持全屏，可将页面添加到手机主屏幕。';updateUi();}});
   document.addEventListener('keydown',event=>{
-    if(/INPUT|SELECT|TEXTAREA/.test(event.target.tagName)||document.querySelector('dialog[open]'))return;
-    const key=event.key.toLowerCase();if(['w','s','arrowup','arrowdown',' ','h','p'].includes(key))event.preventDefault();
+    if(/INPUT|SELECT|TEXTAREA/.test(event.target.tagName)||event.key===' '&&event.target.closest('button,[role="button"],summary')||document.querySelector('dialog[open]'))return;
+    const key=event.key.toLowerCase();if(s.driverMode&&['w','s','arrowup','arrowdown',' ','h','p'].includes(key)){event.preventDefault();if(event.repeat)return;if(key==='p')pause();else RailDriverSeat.action(({w:'power-up',arrowup:'power-up',s:'brake-up',arrowdown:'brake-up',' ':'emergency',h:'horn'})[key]);return;}if(['w','s','arrowup','arrowdown',' ','h','p'].includes(key))event.preventDefault();
     if(key==='w'||key==='arrowup')$('power').click();if(key==='s'||key==='arrowdown')$('brake').click();if(key===' ')$('emergency').click();if(key==='h')$('horn').click();if(key==='p')pause();
   });
   document.addEventListener('visibilitychange',()=>{if(document.hidden){s.paused=true;s.message='页面进入后台，运行已自动暂停。';updateUi();}lastFrame=performance.now();});
@@ -3634,13 +3768,14 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
   verticalTouch(throttle);verticalTouch($('air-brake'));
   let linkedPower=false;
   $('pantograph').addEventListener('click',()=>{
+    if(sim.state.driverMode)return;
     if(linkedPower)return;linkedPower=true;
     if(sim.state.pantograph){if(!sim.state.breaker)$('breaker').click();if(!sim.state.forward)$('forward').click();}
     linkedPower=false;sim.checkTutorial?.();update();
   });
   // One tap to lower: coast and isolate the breaker before lowering the pantograph.
-  $('pantograph').addEventListener('click',()=>{const s=sim.state;if(s.train.kind!=='diesel'&&s.pantograph){$('coast').click();if(s.breaker)$('breaker').click();}else if(s.train.kind!=='diesel'&&!s.pantograph&&s.v<.1&&!sim.world.electrified){sim.applyWorld({electrified:true});}},true);
-  $('start').addEventListener('click',()=>{const s=sim.state;if(!['ready','arrived'].includes(s.phase)||s.emergency)return;if(!s.pantograph)$('pantograph').click();if(!s.pantograph)return;if(!s.breaker)$('breaker').click();if(!s.forward)$('forward').click();if(s.doors)$('doors').click();},true);
+  $('pantograph').addEventListener('click',()=>{const s=sim.state;if(s.driverMode)return;if(s.train.kind!=='diesel'&&s.pantograph){$('coast').click();if(s.breaker)$('breaker').click();}else if(s.train.kind!=='diesel'&&!s.pantograph&&s.v<.1&&!sim.world.electrified){sim.applyWorld({electrified:true});}},true);
+  $('start').addEventListener('click',()=>{const s=sim.state;if(s.driverMode)return;if(!['ready','arrived'].includes(s.phase)||s.emergency)return;if(!s.pantograph)$('pantograph').click();if(!s.pantograph)return;if(!s.breaker)$('breaker').click();if(!s.forward)$('forward').click();if(s.doors)$('doors').click();},true);
   const message=document.createElement('div');message.id='cockpit-message';message.setAttribute('role','status');host.append(message);
   const guide=document.createElement('button');guide.id='cockpit-guide';guide.textContent='新手指导';guide.type='button';document.querySelector('.header-tools').prepend(guide);
   const dialog=document.createElement('dialog');dialog.id='cockpit-help';dialog.innerHTML='<div class="dialog-heading"><h2>新手驾驶指南</h2><button type="button" class="close-dialog" aria-label="关闭指南">×</button></div><p id="cockpit-help-model"></p><ol><li>点驾驶台上的柴油机或受电弓，再接通牵引供电或合闸。</li><li>设前进、关闭车门，点“开始驾驶”。</li><li>右侧控制器向右加牵引；先回惰行，再用左侧制动阀减速。</li><li>看上方速度、限速、距站和预计时间，沿绿色引导线行驶。</li><li>进站前减速、停稳后开门；关门后继续下一站。</li></ol><p class="subtle">按钮标注对应本游戏驾驶台；除东风11G外，目前车型共用模拟司机台布局。</p><button id="cockpit-start-guide" type="button" class="primary">跟着高亮一步步操作</button><button id="cockpit-help-back" type="button">返回驾驶</button>';
@@ -3713,7 +3848,7 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
   $('windshield').append(panel);$('hxd-more').onclick=()=>{$('hxd-equipment').hidden=!$('hxd-equipment').hidden;};
   const fold=document.createElement('button');fold.id='hxd-fold';fold.textContent='收起';fold.onclick=()=>{const closed=panel.classList.toggle('folded');fold.textContent=closed?'展开':'收起';if(closed)$('hxd-equipment').hidden=true;};$('hxd-more').before(fold);
   let departureRequested=false,lastState=null;
-  function action(id){const s=sim.state;s.immersive=s.train.id==='HXD3D';
+  function action(id){const s=sim.state;if(s.driverMode&&window.RailDriverSeat){if(id==='start')id='depart';return RailDriverSeat.action(id);}s.immersive=s.train.id==='HXD3D';
     if(id==='register')I.register(s);else if(id==='connect')I.connect(s);
     else if(id==='start'){if(s.paused){s.paused=false;sim.updateUi();return;}if(!I.register(s))return;I.connect(s);departureRequested=true;$('start').click();}
     else if(id==='power-up'||id==='power-down'){RailPhysics.setLever(s,Math.max(0,Math.min(100,s.lever+(id==='power-up'?10:-10))));}
@@ -3737,10 +3872,83 @@ window.RailDepartures={"builtAt":"2026-11-27T23:40:14.015Z","note":"离线计划
     if(s!==lastState){lastState=s;departureRequested=false;if(hxd)sim.setView('cab');}
     $('hxd-status').textContent=`牵引 ${Math.max(0,s.lever)}% · 制动 ${s.brakeValve}% · ${s.doorState==='closing'?'关门中':s.doors?'门开':'门锁闭'}`;
     $('hxd-register').textContent=s.equipment.registration.status==='success'?'车次已注册':'注册车次';$('hxd-connect').textContent=s.equipment.tail.status==='success'?'列尾已连接':s.equipment.tail.status==='connecting'?'连接中…':'连接列尾';$('hxd-start').textContent=s.paused?'继续驾驶':s.phase==='running'?'运行中':s.doorState==='closing'?'关门中…':'整备发车';$('hxd-wipers').textContent='雨刷 '+(sim.world.wipers?'开':'关');
-    if(departureRequested&&s.phase!=='running'&&s.doorsLocked&&s.equipment.tail.status==='success'){RailPhysics.depart(s);departureRequested=false;}
+    if(!s.driverMode&&departureRequested&&s.phase!=='running'&&s.doorsLocked&&s.equipment.tail.status==='success'){RailPhysics.depart(s);departureRequested=false;}
     if(s.phase==='running')departureRequested=false;
   }
   document.addEventListener('rail-plan-change',update);setInterval(update,120);window.RailImmersionUI={action,update};update();
+})();
+
+</script><script>
+(()=>{
+  'use strict';let context=null,enabled=true,rolling=null,power=null,hiss=null,master=null,pulse=null,lastTime=0;const sim=RailSim;
+  function unlock(){if(!enabled)return;const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio)return;if(!context){try{context=new Audio();master=context.createGain();master.gain.value=.28;master.connect(context.destination);
+      const noise=context.createBuffer(1,context.sampleRate*3,context.sampleRate),a=noise.getChannelData(0);let low=0;for(let i=0;i<a.length;i++){low=(low+(Math.random()*2-1)*.05)/1.03;a[i]=low*3;}
+      function layer(freq,type){const source=context.createBufferSource(),filter=context.createBiquadFilter(),gain=context.createGain();source.buffer=noise;source.loop=true;filter.type=type;filter.frequency.value=freq;gain.gain.value=0;source.connect(filter).connect(gain).connect(master);source.start();return {source,filter,gain};}
+      rolling=layer(350,'lowpass');hiss=layer(2800,'highpass');const osc=context.createOscillator(),gain=context.createGain();osc.type='triangle';osc.frequency.value=50;gain.gain.value=0;osc.connect(gain).connect(master);osc.start();power={source:osc,gain};pulse=context.createOscillator();pulse.type='sine';pulse.frequency.value=35;const pg=context.createGain();pg.gain.value=0;pulse.connect(pg).connect(master);pulse.start();pulse.gain=pg;
+    }catch{context=null;}}if(context?.state==='suspended')context.resume().catch(()=>{});}
+  document.addEventListener('pointerdown',unlock,{passive:true});
+  function click(id){if(!enabled||sim.state.paused||!sim.state.driverMode)return;unlock();if(!context)return;try{const t=context.currentTime,horn=id==='horn',duration=horn?.7:.12;for(const frequency of horn?[310,415]:[180]){const osc=context.createOscillator(),gain=context.createGain();osc.type=horn?'sawtooth':'triangle';osc.frequency.setValueAtTime(frequency,t);if(!horn)osc.frequency.exponentialRampToValueAtTime(70,t+.08);gain.gain.setValueAtTime(.0001,t);gain.gain.linearRampToValueAtTime(horn?.025:.035,t+.015);gain.gain.exponentialRampToValueAtTime(.0001,t+duration);osc.connect(gain).connect(master);osc.start(t);osc.stop(t+duration+.02);}}catch{}}
+  function update(){if(!context)return;const s=sim.state,active=enabled&&s.driverMode&&!s.paused&&!document.hidden,t=context.currentTime,v=s.v/3.6;master.gain.setTargetAtTime(active?.24:0,t,.08);if(!active)return;
+    rolling.gain.gain.setTargetAtTime(Math.min(.23,v*.009),t,.2);rolling.source.playbackRate.setTargetAtTime(.45+Math.min(2,v/18),t,.2);rolling.filter.frequency.setTargetAtTime(160+v*30,t,.2);
+    power.source.frequency.setTargetAtTime(38+v*4+(s.traction||0)*95,t,.15);power.gain.gain.setTargetAtTime(s.breaker?.005+(s.traction||0)*.035:0,t,.15);
+    const dp=s.driver?.lastPipe??s.pipe;s.driver.lastPipe=s.pipe;const pressure=Math.abs(dp-s.pipe);hiss.gain.gain.setTargetAtTime(Math.min(.12,pressure*.017),t,.12);
+    pulse.frequency.setTargetAtTime(32+v*2,t,.2);pulse.gain.gain.setTargetAtTime(v>.2?Math.max(0,Math.sin((s.x||0)*Math.PI/12))**20*.025:0,t,.02);lastTime=t;
+  }
+  function dispose(){document.removeEventListener('pointerdown',unlock);for(const layer of [rolling,power,hiss])try{layer?.source.stop();}catch{}try{pulse?.stop();context?.close();}catch{}context=null;}
+  window.RailDriverAudio={click,toggle(){enabled=!enabled;if(enabled)unlock();return enabled;},get enabled(){return enabled;},dispose};setInterval(update,80);window.addEventListener('pagehide',()=>{if(master&&context)master.gain.setValueAtTime(0,context.currentTime);});
+})();
+
+</script><script>
+(()=>{
+  'use strict';const sim=RailSim,D=RailDriver,P=RailPhysics,$=id=>document.getElementById(id);let selected=null,lastState=null,lastMessage='',toastUntil=0,viewMode='drive',hints=true;
+  const host=$('windshield'),layer=document.createElement('div');layer.id='driver-targets';host.append(layer);
+  const controls={
+    key:{title:'司机钥匙',note:'接通低压控制电路。升弓、主断和换向仍需分别操作。',ops:[['key','转动钥匙']]},
+    register:{title:'车次注册',note:'确认本次出乘的车次。',ops:[['register','确认注册']]},connect:{title:'列尾终端',note:'连接本列模拟列尾装置，等待连接确认。',ops:[['connect','建立连接']]},
+    pantograph:{title:'受电弓',note:'升弓前接通钥匙；降弓前先收牵引并断主断。',ops:[['pantograph','升 / 降弓']]},breaker:{title:'主断路器',note:'受电弓升起后，单独操作主断路器。',ops:[['breaker','合 / 分主断']]},forward:{title:'换向器',note:'停车、惰行时设置前进或中立。',ops:[['forward','前进 / 中立']]},
+    'power-up':{title:'司机控制器',note:'先取得发车许可、缓解自阀和单阀，制动压力降下后再逐级牵引。',ops:[['power-down','− 减一级'],['coast','惰行'],['power-up','＋ 加一级']]},
+    'brake-up':{title:'自阀 · 列车制动',note:'减压制动，运转位充风缓解。长编组后部的制动响应稍晚。',ops:[['brake-down','− 减一级'],['brake-release','运转 / 缓解'],['brake-up','＋ 制动']]},
+    'independent-up':{title:'单阀 · 机车制动',note:'单独控制机车制动缸；发车前应缓解。',ops:[['independent-down','− 减一级'],['independent-release','单独缓解'],['independent-up','＋ 制动']]},
+    doors:{title:'车门联控',note:'停车办理乘降。关门需清空门区并等待锁闭。',ops:[['doors','关 / 开门']]},depart:{title:'发车确认',note:'只检查已完成的整备，不代替司机升弓、合主断或缓解制动。',ops:[['depart','确认发车许可']]},
+    wipers:{title:'刮雨器',note:'开关前窗雨刷。',ops:[['wipers','开 / 关雨刷']]},horn:{title:'鸣笛',note:'短鸣示意。',ops:[['horn','鸣笛']]},emergency:{title:'紧急制动',note:'紧急排风停车。停稳后再次操作才能缓解。',ops:[['emergency','施加 / 缓解急停']]},monitor:{title:'运行监控',note:'查看实际速度、当前允许速度、前方停车点。',ops:[]},systems:{title:'机车状态',note:'屏内显示钥匙、受电弓、主断、方向、牵引、空气压力与门锁。',ops:[]}
+  };
+  const panel=document.createElement('section');panel.id='driver-context';panel.hidden=true;panel.setAttribute('aria-label','驾驶台实物操作');panel.innerHTML='<div class="driver-context-head"><strong id="driver-control-title"></strong><output id="driver-control-state"></output><button id="driver-control-close" aria-label="收起操作">×</button></div><div id="driver-control-actions"></div><p id="driver-control-note"></p>';host.append(panel);$('driver-control-close').onclick=()=>select(null);
+  const tools=document.createElement('div');tools.id='driver-tools';tools.innerHTML='<span>HXD3D <small>司机位</small></span><button id="driver-flow">流程</button><button id="driver-look">看操纵台</button><button id="driver-menu">菜单</button><button id="driver-pause">暂停</button>';host.append(tools);
+  const flow=document.createElement('section');flow.id='driver-checklist';flow.hidden=true;flow.innerHTML='<div><b>出乘整备</b><button id="driver-flow-close" aria-label="收起流程">×</button></div><ol id="driver-flow-list"></ol><p>分步驾驶练习 · 具体设备程序以实车资料为准</p>';host.append(flow);$('driver-flow').onclick=()=>{flow.hidden=!flow.hidden;update();};$('driver-flow-close').onclick=()=>flow.hidden=true;
+  const toast=document.createElement('div');toast.id='driver-caption';toast.setAttribute('role','status');toast.hidden=true;host.append(toast);
+  const menu=document.createElement('dialog');menu.id='driver-menu-dialog';menu.innerHTML='<div class="dialog-heading"><div><small>HXD3D / 出乘</small><h2>驾驶与设置</h2></div><button id="driver-menu-close" aria-label="关闭菜单">×</button></div><div id="driver-menu-grid"></div><details><summary>全部驾驶台控件</summary><div id="driver-all-controls"></div></details><label class="driver-option"><input id="driver-hints" type="checkbox" checked> 显示驾驶台操作点</label><label class="driver-option"><input id="driver-motion" type="checkbox"> 轻微运行振动</label><p>真实感来自分步操纵与连续反馈。当前为游戏近似模型，不能代替实车培训。</p>';document.body.append(menu);
+  let menuPaused=false,menuState=null;function openMenu(){menuState=sim.state;menuPaused=sim.state.paused;sim.state.paused=true;sim.updateUi();menu.showModal();}menu.onclose=()=>{if(sim.state===menuState&&!document.querySelector('dialog[open]'))sim.state.paused=menuPaused;sim.updateUi();};$('driver-menu').onclick=openMenu;$('driver-menu-close').onclick=()=>menu.close();
+  const menuActions=[['本次出乘',()=>{$('open-setup').click();}],['整备与驾驶说明',()=>{flow.hidden=false;}],['环境 / 天气 / 4K',()=>{$('open-world').click();}],['行车语音',()=>{$('atp-voice-toggle').click();try{localStorage.setItem('china-rail-sim.v1.driver-voice',String(window.RailATPVoicePlayer?.enabled));}catch{}}],['音效开关',()=>{window.RailDriverAudio?.toggle();}],['车辆库',()=>{$('open-fleet').click();}],['编组',()=>{$('open-workshop').click();}],['道岔 / 进路',()=>{$('cockpit-route').click();}],['HXD3D 短途练习',()=>practice()],['车站 / 雨夜体验',()=>{$('hxd-experience').click();}],['车顶观察',()=>sim.setView('roof')],['列车左侧',()=>sim.setView('left')],['列车右侧',()=>sim.setView('right')],['回到司机位',()=>{viewMode='drive';sim.setView('cab');}],['向左观察',()=>{if(window.Rail3D)Rail3D.driverYaw=.55;}],['正前方',()=>{if(window.Rail3D){Rail3D.driverYaw=0;Rail3D.driverPitch=0;}}],['向右观察',()=>{if(window.Rail3D)Rail3D.driverYaw=-.55;}],['声音试听',()=>{$('atp-voice-settings').click();}],['恢复画面',()=>RailDisplay.recover()]];
+  function leaveMenu(){if(sim.state===menuState)sim.state.paused=menuPaused;menu.close();}
+  for(const [label,fn]of menuActions){const b=document.createElement('button');b.textContent=label;b.onclick=()=>{leaveMenu();fn();};$('driver-menu-grid').append(b);}
+  for(const [id,control]of Object.entries(controls)){const b=document.createElement('button');b.textContent=control.title;b.onclick=()=>{leaveMenu();sim.setView('cab');viewMode='desk';select(id);};$('driver-all-controls').append(b);}
+  $('driver-hints').onchange=()=>{hints=$('driver-hints').checked;};$('driver-motion').onchange=()=>{if(window.Rail3D)Rail3D.driverMotion=$('driver-motion').checked;};
+  $('driver-pause').onclick=()=>{sim.state.paused=!sim.state.paused;sim.updateUi();update();};$('driver-look').onclick=()=>{viewMode=viewMode==='desk'?'drive':'desk';if(window.Rail3D){Rail3D.driverYaw=0;Rail3D.driverPitch=0;}if(window.Rail3D)Rail3D.driverView=viewMode;sim.setView('cab');};
+  function focusPhysical(id){const api=window.Rail3D;if(!api||innerWidth>=innerHeight)return;const t=api.scene.getObjectByName('hxd3d-driver-cab')?.userData.targets?.find(t=>t.id===id);if(!t)return;const point=t.object.getWorldPosition(new THREE.Vector3()),eye=api.camera.position,dir=api.camera.getWorldDirection(new THREE.Vector3()),base=Math.atan2(dir.x,dir.z)-(api.driverYaw||0),dx=point.x-eye.x,dz=point.z-eye.z;let angle=Math.atan2(dx,dz)-base;while(angle>Math.PI)angle-=Math.PI*2;while(angle<-Math.PI)angle+=Math.PI*2;api.driverYaw=Math.max(-1.05,Math.min(1.05,angle));api.driverPitch=Math.max(-.18,Math.min(.35,Math.atan2(eye.y-point.y,Math.hypot(dx,dz))-.36));}
+  function select(id){selected=id;panel.hidden=!id;for(const b of layer.children)b.classList.toggle('selected',b.dataset.control===id);if(!id)return;const c=controls[id];if(!c)return;viewMode='desk';if(window.Rail3D)Rail3D.driverView='desk';sim.setView('cab');focusPhysical(id);$('driver-control-title').textContent=c.title;$('driver-control-note').textContent=c.note;$('driver-control-actions').replaceChildren();for(const [action,label]of c.ops){const b=document.createElement('button');b.textContent=label;b.dataset.driverAction=action;b.onclick=()=>perform(action);$('driver-control-actions').append(b);}update();}
+  function perform(id){const s=sim.state;D.ensure(s);let ok;
+    if(['wipers','horn'].includes(id)){if(s.paused){s.message='已暂停，请先继续';ok=false;}else if(id==='wipers'){sim.applyWorld({wipers:!sim.world.wipers});ok=true;}else{s.message='已鸣笛';ok=true;}}
+    else ok=D.action(s,id,P);if(ok){window.RailDriverAudio?.click(id);if(id==='key'&&s.driver.key){let voice=true;try{voice=localStorage.getItem('china-rail-sim.v1.driver-voice')!=='false';}catch{}window.RailATPVoicePlayer?.setEnabled(voice);}}toastUntil=performance.now()+3200;toast.textContent=s.message;toast.hidden=false;lastMessage=s.message;sim.updateUi();update();return ok;
+  }
+  function practice(){if(sim.state.v>.1){sim.state.message='请先停车再重新出乘';return;}const base=sim.fleet.find(t=>t.id==='HXD3D');sim.applyRoute(practiceRoute(),RailWorkshop.normalize(base));sim.applyWorld({electrified:true,weather:'clear',timeMode:'manual',manualSeconds:32400,greenGuide:false});sim.closeDialogs();sim.state.paused=false;viewMode='drive';select(null);sim.setView('cab');}
+  const practiceRoute=D.practiceRoute;
+  function update(){const s=sim.state,on=s.train.id==='HXD3D';document.body.classList.toggle('driver-seat',on);tools.hidden=!on;layer.hidden=!on||sim.view!=='cab';if(!on){panel.hidden=true;flow.hidden=true;toast.hidden=true;return;}
+    D.ensure(s);layer.hidden=sim.view!=='cab'||!window.Rail3D;if(lastState!==s){lastState=s;selected=null;panel.hidden=true;viewMode='drive';if(window.Rail3D){Rail3D.driverYaw=0;Rail3D.driverPitch=0;}sim.setView('cab');lastMessage='';}
+    if(window.Rail3D)Rail3D.driverView=viewMode;$('driver-pause').textContent=s.paused?'继续':'暂停';$('driver-look').textContent=viewMode==='desk'?'看前方':'看操纵台';
+    if(s.message!==lastMessage){lastMessage=s.message;toastUntil=performance.now()+3500;toast.textContent=s.message;}toast.hidden=performance.now()>toastUntil||!s.message||s.paused;
+    if(selected){const e=s.equipment,d=s.driver;let value=({key:d.key?'钥匙已接通':'钥匙断开',register:e.registration.status==='success'?'车次已注册':s.service,connect:e.tail.status==='success'?'连接成功':e.tail.status==='connecting'?'连接中…':'未连接',pantograph:s.pantograph?'升起':'降下',breaker:s.breaker?'闭合':'断开',forward:s.forward?'前进':'中立','power-up':d.notch+' 级','brake-up':(s.brakeValve?Math.round(s.brakeValve/16)+' 级制动':'运转位')+' / '+Math.round(s.pipe)+' kPa','independent-up':Math.round(d.locoCylinder)+' kPa',doors:s.doorState==='closing'?'正在关门':s.doors?'开启':'锁闭',depart:s.phase==='running'?'发车许可已确认':'检查整备',wipers:sim.world.wipers?'开启':'关闭'})[selected]||'';$('driver-control-state').textContent=value;}
+    if(!flow.hidden){const items=D.checklist(s),list=$('driver-flow-list');if(list.children.length!==items.length){list.replaceChildren(...items.map(item=>{const li=document.createElement('li'),button=document.createElement('button');button.onclick=()=>select(item.id==='brake-release'?'brake-up':item.id==='independent-release'?'independent-up':item.id);li.append(button);return li;}));}items.forEach((item,i)=>{const button=list.children[i].firstChild;button.textContent=(item.done?'✓ ':'○ ')+item.label;button.className=item.done?'done':'';});}
+  }
+  let cabIdentity=null;function frame(api,s){if(s.train.id!=='HXD3D'||!s.driverMode)return;const model=api.scene.getObjectByName('hxd3d-driver-cab');if(!model)return;const targets=model.userData.targets||[];
+    if(cabIdentity!==model){cabIdentity=model;layer.replaceChildren();for(const t of targets){const b=document.createElement('button');b.type='button';b.dataset.control=t.id;b.setAttribute('aria-label',t.title);b.title=t.title;b.innerHTML='<i></i><span>'+t.title+'</span>';b.onclick=e=>{e.stopPropagation();select(t.id);};layer.append(b);}}
+    api.scene.updateMatrixWorld(true);const canvas=api.renderer.domElement,r=canvas.getBoundingClientRect();for(let i=0;i<targets.length;i++){const t=targets[i],b=layer.children[i],v=t.object.getWorldPosition(new THREE.Vector3()).project(api.camera);const visible=sim.view==='cab'&&v.z<1&&v.z>-.99&&Math.abs(v.x)<.98&&Math.abs(v.y)<.98;b.hidden=!visible;b.style.left=((v.x+1)/2*r.width)+'px';b.style.top=((1-v.y)/2*r.height)+'px';b.classList.toggle('selected',t.id===selected);b.classList.toggle('quiet',!hints);}
+    panel.hidden=!selected||sim.view!=='cab';
+  }
+  let drag=null,suppressClick=false;
+  host.addEventListener('pointerdown',e=>{if(sim.state.driverMode&&sim.view==='cab'&&e.target.tagName==='CANVAS'&&window.Rail3D){drag={id:e.pointerId,x:e.clientX,y:e.clientY,yaw:Rail3D.driverYaw||0,pitch:Rail3D.driverPitch||0};suppressClick=false;}});
+  host.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id||!window.Rail3D)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.hypot(dx,dy)>8)suppressClick=true;if(suppressClick){Rail3D.driverYaw=Math.max(-.85,Math.min(.85,drag.yaw-dx/host.clientWidth*1.5));Rail3D.driverPitch=Math.max(-.18,Math.min(.24,drag.pitch-dy/host.clientHeight*.65));}});
+  window.addEventListener('pointerup',()=>{drag=null;});window.addEventListener('pointercancel',()=>{drag=null;suppressClick=false;});host.addEventListener('click',e=>{if(suppressClick&&e.target.tagName==='CANVAS'){e.stopPropagation();e.preventDefault();suppressClick=false;}},true);
+  document.addEventListener('rail-plan-change',update);document.addEventListener('rail-view-change',update);document.addEventListener('rail-display-change',update);window.RailDriverSeat={action:perform,select,update,frame,practice,practiceRoute};setInterval(update,120);update();
 })();
 
 </script>
